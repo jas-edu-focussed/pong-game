@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pong vs AI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-wrap">
+    <h1>Pong vs AI</h1>
+    <div class="hud">
+      <div>Player: <span id="playerScore">0</span></div>
+      <div>AI: <span id="aiScore">0</span></div>
+      <div>First to 7 wins</div>
+    </div>
+    <p class="hint">Move with W/S or Arrow Up/Down</p>
+    <canvas id="game" width="900" height="600"></canvas>
+    <div class="controls">
+      <button id="restartBtn" type="button">Restart Game</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
